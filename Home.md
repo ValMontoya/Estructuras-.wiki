@@ -1,5 +1,5 @@
-**Estructuras:**
-### Definición
+### ## **Estructuras:**
+## # ### Definición
 **# # ### ## Una estructura es un conjunto de elemento unidos entre sí capaces de soportar los**
 **# # ### ## fuerzas que actúan sobre ella, con el objeto de conservar su forma.**
 **# # ### ## Las fuerzas que actúan sobre una estructura se denominan cargas y pueden ser de dos**
